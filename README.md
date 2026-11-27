@@ -16,6 +16,10 @@ graph LR
     D --> E[Transformers]
     E --> F[Autoregressive generation]
     F --> G[Autoencoders/VAE]
+    G --> H[GANs & DCGANs]
+    H --> I[Specialized GANs]
+    I --> J[Diffusion Models]
+    J --> K[LLMs & Multimodal AI]
 ```
 
 ---
@@ -35,7 +39,11 @@ graph LR
 │   ├── 07-transformers-and-autoregressive-models.md      # Transformers, attention, autoregressive generation
 │   ├── 08-transformer-types-and-image-generation.md      # Encoder/Decoder types, Pixel RNN, Pixel CNN
 │   ├── 09-autoencoders-and-vaes.md                       # Autoencoders, VAE, reparameterization, ELBO, KL divergence
-│   └── 10-TODO-probability-to-generative-ai-high-dimensional.md  # Stub — handbook not yet available
+│   ├── 10-TODO-probability-to-generative-ai-high-dimensional.md  # Stub — handbook not yet available
+│   ├── 11-gans-and-dcgans.md                             # GAN minimax game, real/fake penalties, mode collapse, DCGAN
+│   ├── 12-gan-architectures-and-image-translation.md     # Pix2Pix, CycleGAN, paired/unpaired data, cGAN, WGAN, StyleGAN
+│   ├── 13-diffusion-models-and-ddpm.md                   # Forward/Reverse diffusion, DDPM 8-step loop, U-Net, LDM
+│   └── 14-llms-prompt-tuning-and-multimodal-ai.md        # Generative vs discriminative, Transformers scaling, PEFT, Multimodal
 ├── notebooks/
 │   ├── mnist-cnn-classification.ipynb                    # Hands-on CNN digit classifier (TensorFlow/Keras)
 │   └── vae-mnist.ipynb                                   # Hands-on AE vs VAE lab — latent plots + digit generation (PyTorch)
@@ -56,6 +64,10 @@ graph LR
 | [Transformers & Autoregressive Models](notes/07-transformers-and-autoregressive-models.md) | Attention mechanism · Autoregressive modeling · Next-token prediction · Word generation |
 | [Transformer Types & Image Generation](notes/08-transformer-types-and-image-generation.md) | Encoder/Decoder variants · Pixel RNN · Pixel CNN · Masked convolutions · Evolution summary |
 | [Autoencoders & VAEs](notes/09-autoencoders-and-vaes.md) | Encoder/Decoder/Latent space · μ and σ · Gaussian latent · Reparameterization trick · Reconstruction loss · KL divergence · ELBO |
+| [GANs & DCGANs](notes/11-gans-and-dcgans.md) | Adversarial game · Minimax objective · Real/Fake penalties · Mode collapse · DCGAN transposed convs & training loop |
+| [GAN Architectures & Image Translation](notes/12-gan-architectures-and-image-translation.md) | Paired vs Unpaired data · Pix2Pix & U-Net · CycleGAN dual generators/discriminators · cGAN · WGAN · StyleGAN |
+| [Diffusion Models & DDPM](notes/13-diffusion-models-and-ddpm.md) | Forward & Reverse Markov chains · 8-step training breakdown · U-Net noise predictor · Latent Diffusion (LDM) · Guided diffusion |
+| [LLMs, Prompt Tuning & Multimodal AI](notes/14-llms-prompt-tuning-and-multimodal-ai.md) | Generative vs Discriminative mechanics · Transformers & GPU scaling · Enterprise LLMs · PEFT / Prompt Tuning · Native Multimodal AI |
 
 ## Hands-on Labs
 
@@ -76,6 +88,10 @@ If you're new to the topic, read in this order:
 7. **Transformers & Autoregressive Models** → attention, next-token prediction
 8. **Transformer Types & Image Generation** → encoder/decoder variants, pixel-level generation
 9. **Autoencoders & VAEs** → compressing data and generating from a latent space
+10. **GANs & DCGANs** → adversarial dynamics, minimax game, and deep convolutional image synthesis
+11. **GAN Architectures & Image Translation** → paired (Pix2Pix) vs unpaired (CycleGAN) translation, cGAN, WGAN, and StyleGAN
+12. **Diffusion Models & DDPM** → denoising Markov chains, noise prediction, and Latent Diffusion
+13. **LLMs, Prompt Tuning & Multimodal AI** → foundation models, PEFT soft prompts, and cross-modal reasoning
 
 ## Credits
 
